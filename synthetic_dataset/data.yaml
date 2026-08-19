@@ -1,0 +1,11 @@
+names:
+  0: Phone
+  1: earphone
+  2: hand_gestures
+  3: head_rotation
+  4: normal
+  5: paper_passing
+  6: smartwatch
+path: C:\Users\poorn\Downloads\malpractice-detection-system-main\malpractice-detection-system-main\synthetic_dataset
+train: images/train
+val: images/val

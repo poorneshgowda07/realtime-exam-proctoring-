@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ProctorAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .metric-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            animation: fadeIn 0.5s;
+        }
+        .metric-box.red { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .metric-box.orange { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .metric-box.green { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+        .metric-value {
+            font-size: 60px;
+            font-weight: bold;
+            margin: 20px 0;
+            animation: countUp 0.5s;
+        }
+        .metric-label {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .refresh-status {
+            position: fixed;
+            top: 70px;
+            right: 20px;
+            background: #00ff00;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+            z-index: 1000;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.05); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes countUp {
+            from { transform: scale(0.5); }
+            to { transform: scale(1); }
+        }
+        .logs-section {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .log-item {
+            background: #2a2a2a;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+            display: flex;
+            justify-content: space-between;
+            animation: slideIn 0.3s;
+        }
+        .log-item.high { border-left-color: #ff4444; }
+        .log-item.medium { border-left-color: #ffa500; }
+        @keyframes slideIn {
+            from { transform: translateX(-20px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .debug-info {
+            background: #000;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+            margin: 20px 0;
+            font-size: 12px;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo"><h2>🎓 ProctorAI</h2></div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item active"><span class="icon">📊</span> Dashboard</a>
+                <a href="upload.html" class="nav-item"><span class="icon">📤</span> Upload</a>
+                <a href="live.html" class="nav-item"><span class="icon">📹</span> Live Detection</a>
+                
+                <a href="settings.html" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div>
+                    <h1>📊 LIVE DASHBOARD</h1>
+                    <p>Auto-updates every 3 seconds from Flask API (localhost:5000)</p>
+                </div>
+            </header>
+
+            <div class="refresh-status" id="status">🟢 LIVE</div>
+
+            <!-- Metrics -->
+            <div class="metrics">
+                <div class="metric-box red">
+                    <div class="metric-label">🔴 HIGH ALERTS</div>
+                    <div class="metric-value" id="highAlerts">0</div>
+                </div>
+                <div class="metric-box orange">
+                    <div class="metric-label">🟡 MEDIUM ALERTS</div>
+                    <div class="metric-value" id="mediumAlerts">0</div>
+                </div>
+                <div class="metric-box green">
+                    <div class="metric-label">📹 TOTAL VIDEOS</div>
+                    <div class="metric-value" id="totalVideos">0</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-label">🎯 TOTAL DETECTIONS</div>
+                    <div class="metric-value" id="totalDetections">0</div>
+                </div>
+            </div>
+
+            <!-- Debug Info -->
+            <div class="debug-info" id="debug">
+                [LOADING] Initializing dashboard...
+            </div>
+
+            <!-- Recent Logs -->
+            <div class="logs-section">
+                <h3>🚨 RECENT DETECTIONS (Last 10)</h3>
+                <div id="logsList">
+                    <p style="text-align:center; color:#999;">Loading...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const API = 'http://localhost:5000';  // ✅ BACKEND API PORT
+        let updateCount = 0;
+
+        async function updateDashboard() {
+            const status = document.getElementById('status');
+            const debug = document.getElementById('debug');
+            
+            try {
+                updateCount++;
+                status.textContent = '🔄 UPDATING...';
+                status.style.background = '#ffa500';
+                
+                debug.innerHTML = `[${new Date().toLocaleTimeString()}] Fetching from ${API}/logs... (Update #${updateCount})`;
+                
+                // Fetch logs
+                const response = await fetch(`${API}/logs`);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status} - ${response.statusText}`);
+                }
+                
+                const data = await response.json();
+                
+                // Handle both response formats
+                let logs = [];
+                if (data.logs && Array.isArray(data.logs)) {
+                    logs = data.logs;
+                } else if (Array.isArray(data)) {
+                    logs = data;
+                }
+                
+                debug.innerHTML += `\n[${new Date().toLocaleTimeString()}] ✅ Received ${logs.length} logs`;
+                
+                if (logs.length > 0) {
+                    processData(logs);
+                    status.textContent = '🟢 LIVE';
+                    status.style.background = '#00ff00';
+                } else {
+                    // Reset metrics to 0
+                    document.getElementById('highAlerts').textContent = '0';
+                    document.getElementById('mediumAlerts').textContent = '0';
+                    document.getElementById('totalVideos').textContent = '0';
+                    document.getElementById('totalDetections').textContent = '0';
+                    document.getElementById('logsList').innerHTML = '<p style="text-align:center;color:#999;">No detections yet - Upload a video or start live detection!</p>';
+                    
+                    debug.innerHTML += '\n⚠️ NO DATA - Upload video or use live detection';
+                    status.textContent = '🟡 NO DATA';
+                    status.style.background = '#ffa500';
+                }
+                
+            } catch (error) {
+                console.error('Dashboard error:', error);
+                debug.innerHTML = `[${new Date().toLocaleTimeString()}] ❌ ERROR: ${error.message}\n\n` +
+                                  `✓ Frontend: http://localhost:5500 (you are here)\n` +
+                                  `✗ Backend: ${API} (not responding)\n\n` +
+                                  `Make sure Flask is running: python app.py`;
+                status.textContent = '🔴 ERROR';
+                status.style.background = '#ff0000';
+            }
+        }
+
+        function processData(logs) {
+            let high = 0, medium = 0, low = 0, totalDet = 0;
+            const videos = new Set();
+            
+            logs.forEach(log => {
+                if (!log) return;
+                
+                videos.add(log.filename || 'unknown');
+                totalDet += log.total_detections || (log.detections ? log.detections.length : 0);
+                
+                if (log.detections && Array.isArray(log.detections)) {
+                    log.detections.forEach(det => {
+                        if (!det) return;
+                        if (det.alert_level === 'HIGH') high++;
+                        else if (det.alert_level === 'MEDIUM') medium++;
+                        else low++;
+                    });
+                }
+            });
+            
+            // Update metrics with animation
+            animateValue('highAlerts', high);
+            animateValue('mediumAlerts', medium);
+            animateValue('totalVideos', videos.size);
+            animateValue('totalDetections', totalDet);
+            
+            // Update debug
+            document.getElementById('debug').innerHTML = 
+                `[${new Date().toLocaleTimeString()}] ✅ DASHBOARD UPDATED!\n` +
+                `Videos: ${videos.size} | Total Detections: ${totalDet}\n` +
+                `High: ${high} | Medium: ${medium} | Low: ${low}`;
+            
+            // Show recent logs
+            displayLogs(logs.slice(-10).reverse());
+        }
+
+        function animateValue(id, value) {
+            const elem = document.getElementById(id);
+            if (!elem) return;
+            elem.style.animation = 'none';
+            setTimeout(() => {
+                elem.textContent = value;
+                elem.style.animation = 'countUp 0.5s';
+            }, 10);
+        }
+
+        function displayLogs(logs) {
+            const container = document.getElementById('logsList');
+            if (!container) return;
+            
+            if (!logs || logs.length === 0) {
+                container.innerHTML = '<p style="text-align:center;color:#999;">No detections yet</p>';
+                return;
+            }
+            
+            container.innerHTML = logs.map((log, i) => {
+                if (!log || !log.detections || !Array.isArray(log.detections)) {
+                    return '';
+                }
+                
+                const firstDet = log.detections[0] || {};
+                const alertClass = (firstDet.alert_level || 'low').toLowerCase();
+                const emoji = alertClass === 'high' ? '🔴' : alertClass === 'medium' ? '🟡' : '🟢';
+                
+                return `
+                    <div class="log-item ${alertClass}" style="animation-delay: ${i * 0.05}s">
+                        <div>
+                            <strong>${emoji} ${log.filename || 'Unknown'}</strong>
+                            <div style="color:#999; font-size:12px; margin-top:5px;">
+                                ${log.timestamp ? new Date(log.timestamp).toLocaleString() : 'N/A'} • ${log.total_detections || log.detections.length} detections
+                            </div>
+                            <div style="margin-top:8px;">
+                                ${log.detections.slice(0, 3).map(d => 
+                                    d ? `<span style="background:#333; padding:4px 8px; border-radius:5px; margin-right:5px; font-size:11px;">${d.class || 'Unknown'} ${((d.confidence || 0)*100).toFixed(0)}%</span>` : ''
+                                ).join('')}
+                            </div>
+                        </div>
+                        <div style="text-align:right;">
+                            <div style="font-size:28px; font-weight:bold;">${log.detections.length}</div>
+                            <div style="font-size:11px; color:#999;">OBJECTS</div>
+                        </div>
+                    </div>
+                `;
+            }).filter(html => html).join('');
+        }
+
+        // Start auto-update
+        console.log('🎯 ProctorAI Dashboard Initializing...');
+        console.log('📡 Frontend URL: http://localhost:5500');
+        console.log('🔌 Backend API: http://localhost:5000');
+        updateDashboard();
+        setInterval(updateDashboard, 3000);
+        console.log('✅ Auto-update enabled (every 3 seconds)');
+    </script>
+</body>
+</html>

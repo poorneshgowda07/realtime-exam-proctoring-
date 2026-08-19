@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload - Malpractice Detection</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+    /* Modern Toast Notification Container */
+    .toast-container {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        pointer-events: none;
+    }
+    
+    .toast {
+        pointer-events: auto;
+        width: 320px;
+        padding: 16px 20px;
+        border-radius: 12px;
+        background: rgba(30, 30, 30, 0.85);
+        backdrop-filter: blur(12px) saturate(180%);
+        -webkit-backdrop-filter: blur(12px) saturate(180%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: #fff;
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        transform: translateX(120%);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .toast.show {
+        transform: translateX(0);
+    }
+    
+    .toast-success {
+        border-left: 4px solid #00f0ff;
+        box-shadow: 0 0 20px rgba(0, 240, 255, 0.25), 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    }
+    
+    .toast-info {
+        border-left: 4px solid #f0a300;
+        box-shadow: 0 0 20px rgba(240, 163, 0, 0.25), 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    }
+    
+    .toast-error {
+        border-left: 4px solid #ff0055;
+        box-shadow: 0 0 20px rgba(255, 0, 85, 0.25), 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    }
+    
+    .toast-icon {
+        font-size: 1.5em;
+        line-height: 1;
+    }
+    
+    .toast-content {
+        flex: 1;
+    }
+    
+    .toast-title {
+        font-weight: bold;
+        margin-bottom: 4px;
+        color: #00f0ff;
+    }
+    
+    .toast-message {
+        font-size: 0.9em;
+        color: #ccc;
+    }
+    
+    /* Beautiful Instant Result Card styling */
+    .instant-success-card {
+        background: rgba(0, 240, 255, 0.08);
+        border: 1px solid rgba(0, 240, 255, 0.3);
+        border-radius: 12px;
+        padding: 22px;
+        margin: 25px 0;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        animation: fadeIn 0.4s ease-out;
+        box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+    }
+    
+    .instant-success-icon {
+        font-size: 2.5em;
+    }
+    
+    .instant-success-text h4 {
+        color: #00f0ff;
+        font-size: 1.25em;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+    
+    .instant-success-text p {
+        color: #e0e0e0;
+        font-size: 0.95em;
+        line-height: 1.45;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Enhancing loading spinner text */
+    .loading-spinner p {
+        font-size: 1.15em;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+        animation: pulse 1.5s infinite alternate;
+    }
+    
+    @keyframes pulse {
+        from { opacity: 0.6; }
+        to { opacity: 1; }
+    }
+    </style>
+</head>
+<body>
+    <!-- Modern Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🎓 ProctorAI</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">
+                    <span class="icon">📊</span> Dashboard
+                </a>
+                <a href="upload.html" class="nav-item active">
+                    <span class="icon">📤</span> Upload
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="icon">⚙️</span> Settings
+                </a>
+                <a href="live.html" class="nav-item">
+    <span class="icon">📹</span> Live Detection
+</a>
+
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div>
+                    <h1>Upload & Detect</h1>
+                    <p>Upload an image or video to detect exam malpractice</p>
+                </div>
+            </header>
+
+            <div class="upload-section">
+                <!-- Upload Box -->
+                <div class="upload-box" id="uploadBox">
+                    <div class="upload-icon">📁</div>
+                    <h2>Click or Drag & Drop to Upload</h2>
+                    <p>Images: JPG, PNG | Videos: MP4, AVI, MOV</p>
+                    <input type="file" id="fileInput" accept="image/*,video/*" style="display: none;">
+                </div>
+
+                <!-- File Info -->
+                <div id="fileInfo" class="file-info hidden">
+                    <p>Selected: <strong id="fileName"></strong></p>
+                    <p>Size: <strong id="fileSize"></strong></p>
+                    <p>Type: <strong id="fileType"></strong></p>
+                </div>
+
+                <!-- Preview -->
+                <div id="previewBox" class="result-image-container hidden">
+                    <h3>📸 Preview</h3>
+                    <img id="preview" src="" alt="Preview" class="result-image" style="max-height: 300px;">
+                    <video id="videoPreview" controls class="result-image" style="max-height: 300px; display: none;"></video>
+                </div>
+
+                <!-- Settings -->
+                <div class="settings-box">
+                    <label>Confidence Threshold: <span id="confidenceValue">0.3</span></label>
+                    <input type="range" id="confidenceSlider" min="0.1" max="0.9" step="0.05" value="0.3" class="slider">
+                </div>
+
+                <!-- Detection Button -->
+                <button id="detectBtn" class="btn btn-primary" disabled style="width: 100%; font-size: 1.2em;">
+                    🔍 Detect Malpractice
+                </button>
+            </div>
+
+            <!-- Instant Status Notification Card -->
+            <div id="instantSuccessCard" class="instant-success-card hidden">
+                <span class="instant-success-icon">✅</span>
+                <div class="instant-success-text">
+                    <h4>Malpractice detected successfully ✅</h4>
+                    <p>View the processed file in your Downloads folder once backend processing is complete.</p>
+                </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="loadingSpinner" class="loading-spinner hidden">
+                <div class="spinner"></div>
+                <p>Processing... Please wait</p>
+            </div>
+
+            <!-- Results Section -->
+            <div id="resultsSection" class="results-section hidden">
+                <div class="results-header">
+                    <h2>📊 Detection Results</h2>
+                    <button class="btn btn-secondary btn-sm" onclick="resetUpload()">↻ Upload Another</button>
+                </div>
+
+                <!-- Processed Image/Video -->
+                <div class="result-image-container">
+                    <h3>✅ Processed Result</h3>
+                    <img id="processedImage" src="" alt="Processed" class="result-image">
+                    <video id="processedVideo" controls class="result-image" style="display: none;"></video>
+                    
+                    <a id="downloadLink" href="#" download style="text-decoration: none;">
+                        <button class="btn btn-success" style="margin-top: 15px;">
+                            ⬇️ Download Result
+                        </button>
+                    </a>
+                </div>
+
+                <!-- Detections Table -->
+                <div class="detections-table">
+                    <h3>🎯 Detected Malpractice</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Type</th>
+                                <th>Confidence</th>
+                                <th>Info</th>
+                                <th>Alert</th>
+                            </tr>
+                        </thead>
+                        <tbody id="detectionsBody">
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Summary -->
+                <div class="detection-summary">
+                    <h3>📈 Summary</h3>
+                    <p>Total Detections: <strong id="totalDetections">0</strong></p>
+                    <div id="classificationSummary"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:5000';
+
+        // Elements
+        const uploadBox = document.getElementById('uploadBox');
+        const fileInput = document.getElementById('fileInput');
+        const detectBtn = document.getElementById('detectBtn');
+        const resultsSection = document.getElementById('resultsSection');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const previewBox = document.getElementById('previewBox');
+        const fileInfo = document.getElementById('fileInfo');
+
+        // Click to upload
+        uploadBox.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        // Drag & Drop
+        uploadBox.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadBox.classList.add('dragover');
+        });
+
+        uploadBox.addEventListener('dragleave', () => {
+            uploadBox.classList.remove('dragover');
+        });
+
+        uploadBox.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadBox.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                fileInput.files = files;
+                updateFileInfo();
+            }
+        });
+
+        // File selected
+        fileInput.addEventListener('change', updateFileInfo);
+
+        // Confidence Slider
+        document.getElementById('confidenceSlider').addEventListener('input', (e) => {
+            document.getElementById('confidenceValue').textContent = e.target.value;
+        });
+
+        // Toast Notification System
+        function showToast(title, message, type = 'success') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${type}`;
+            
+            const icon = type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️';
+            
+            toast.innerHTML = `
+                <div class="toast-icon">${icon}</div>
+                <div class="toast-content">
+                    <div class="toast-title" style="color: ${type === 'success' ? '#00f0ff' : type === 'error' ? '#ff0055' : '#f0a300'}">${title}</div>
+                    <div class="toast-message">${message}</div>
+                </div>
+            `;
+            
+            container.appendChild(toast);
+            
+            // Trigger animation
+            setTimeout(() => {
+                toast.classList.add('show');
+            }, 10);
+            
+            // Remove after delay
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => {
+                    toast.remove();
+                }, 400);
+            }, 4500);
+        }
+
+        let pollingInterval = null;
+
+        // Detect Button
+        detectBtn.addEventListener('click', async () => {
+            const file = fileInput.files[0];
+            const confidence = parseFloat(document.getElementById('confidenceSlider').value);
+            const isVideo = file.type.startsWith('video/');
+
+            // Update spinner text
+            document.querySelector('#loadingSpinner p').textContent = 'Processing malpractice detection...';
+            loadingSpinner.classList.remove('hidden');
+            resultsSection.classList.add('hidden');
+            document.getElementById('instantSuccessCard').classList.add('hidden');
+            detectBtn.disabled = true;
+
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+
+            try {
+                const formData = new FormData();
+                formData.append('file', file);
+                formData.append('confidence', confidence);
+
+                const endpoint = isVideo ? '/detect/video' : '/detect/image';
+                const url = `${API_URL}${endpoint}`;
+
+                console.log('Uploading to:', url);
+
+                const response = await fetch(url, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Server error: ${response.status}`);
+                }
+
+                const result = await response.json();
+                console.log('Upload Result (Async task created):', result);
+                
+                if (response.status === 202 || result.status === 'success') {
+                    const taskId = result.task_id;
+                    
+                    // 1. Immediately show success popup/notification after upload
+                    showToast('Upload Successful! 🚀', 'ProctorAI has started malpractice detection in the background.', 'success');
+                    
+                    // 2. Immediately show the success card
+                    document.getElementById('instantSuccessCard').classList.remove('hidden');
+                    
+                    // 3. Keep spinner showing with focused text
+                    document.querySelector('#loadingSpinner p').textContent = 'Processing malpractice detection...';
+                    
+                    // 4. Respond instantly, start polling backend status in the background
+                    pollingInterval = setInterval(async () => {
+                        try {
+                            const statusRes = await fetch(`${API_URL}/detect/status/${taskId}`);
+                            if (!statusRes.ok) return;
+                            
+                            const taskData = await statusRes.json();
+                            console.log('Polling Task Status:', taskData);
+                            
+                            if (taskData.status === 'completed') {
+                                clearInterval(pollingInterval);
+                                pollingInterval = null;
+                                
+                                // Hide loader and card
+                                loadingSpinner.classList.add('hidden');
+                                document.getElementById('instantSuccessCard').classList.add('hidden');
+                                detectBtn.disabled = false;
+                                
+                                // Show finished success toast
+                                showToast('Detection Complete! ✅', 'Your processed file is saved in the Downloads folder.', 'success');
+                                
+                                // Display the results
+                                displayResults(taskData);
+                            } else if (taskData.status === 'error') {
+                                clearInterval(pollingInterval);
+                                pollingInterval = null;
+                                
+                                loadingSpinner.classList.add('hidden');
+                                document.getElementById('instantSuccessCard').classList.add('hidden');
+                                detectBtn.disabled = false;
+                                
+                                showToast('Detection Failed ❌', taskData.message || 'An error occurred during background processing.', 'error');
+                            }
+                        } catch (pollErr) {
+                            console.error('Error during status polling:', pollErr);
+                        }
+                    }, 1500);
+                    
+                } else {
+                    showToast('Upload Failed ❌', result.message || 'Unknown error', 'error');
+                    loadingSpinner.classList.add('hidden');
+                    detectBtn.disabled = false;
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                showToast('Connection Error ❌', 'Make sure the backend Flask server is running!', 'error');
+                loadingSpinner.classList.add('hidden');
+                detectBtn.disabled = false;
+            }
+        });
+
+        function updateFileInfo() {
+            if (fileInput.files.length > 0) {
+                const file = fileInput.files[0];
+                const isImage = file.type.startsWith('image/');
+                const isVideo = file.type.startsWith('video/');
+
+                document.getElementById('fileName').textContent = file.name;
+                document.getElementById('fileSize').textContent = (file.size / 1024 / 1024).toFixed(2) + ' MB';
+                document.getElementById('fileType').textContent = isImage ? 'Image' : isVideo ? 'Video' : 'Unknown';
+                fileInfo.classList.remove('hidden');
+
+                // Show preview
+                showPreview(file, isImage, isVideo);
+                detectBtn.disabled = false;
+            }
+        }
+
+        function showPreview(file, isImage, isVideo) {
+            const preview = document.getElementById('preview');
+            const videoPreview = document.getElementById('videoPreview');
+            previewBox.classList.remove('hidden');
+
+            if (isImage) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                    videoPreview.style.display = 'none';
+                };
+                reader.readAsDataURL(file);
+            } else if (isVideo) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    videoPreview.src = e.target.result;
+                    videoPreview.style.display = 'block';
+                    preview.style.display = 'none';
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+       function displayResults(result) {
+    const isVideo = result.processed_video_url !== undefined;
+    const processedUrl = `${API_URL}${result.processed_image_url || result.processed_video_url}`;
+    
+    if (isVideo) {
+        document.getElementById('processedImage').style.display = 'none';
+        let vid = document.getElementById('processedVideo');
+        if (!vid) {
+            vid = document.createElement('video');
+            vid.id = 'processedVideo';
+            vid.controls = true;
+            vid.className = 'result-image';
+            document.querySelector('.result-image-container').appendChild(vid);
+        }
+        vid.src = processedUrl;
+        vid.style.display = 'block';
+        vid.load(); // Force load
+    } else {
+        const img = document.getElementById('processedImage');
+        img.src = processedUrl + '?t=' + new Date().getTime(); // Cache bust
+        img.style.display = 'block';
+        img.onload = () => console.log('Image loaded successfully');
+        img.onerror = () => console.error('Image failed to load');
+        
+        const vid = document.getElementById('processedVideo');
+        if (vid) vid.style.display = 'none';
+    }
+    
+    document.getElementById('downloadLink').href = processedUrl;
+    
+    // Automatically trigger file download for processed image or video
+    setTimeout(() => {
+        try {
+            const autoLink = document.createElement('a');
+            autoLink.href = processedUrl;
+            autoLink.setAttribute('download', result.filename ? `detected_${result.filename}` : 'detected_result');
+            document.body.appendChild(autoLink);
+            autoLink.click();
+            document.body.removeChild(autoLink);
+            console.log('✅ Automatic download triggered successfully');
+        } catch (e) {
+            console.error('❌ Automatic download failed:', e);
+        }
+    }, 400);
+
+    document.getElementById('totalDetections').textContent = result.detection_count;
+    
+    // Rest of function stays same...
+    const tbody = document.getElementById('detectionsBody');
+    tbody.innerHTML = '';
+    
+    if (result.detections.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" style="text-align: center; color: #0f0;">✅ No malpractice detected!</td></tr>';
+    } else {
+        result.detections.slice(0, 50).forEach((det, idx) => {
+            const alertLevel = det.alert_level || 'MEDIUM';
+            const alertEmoji = alertLevel === 'HIGH' ? '🔴' : alertLevel === 'MEDIUM' ? '🟡' : '🟢';
+            const info = det.timestamp || `(${Math.round(det.bbox.x1)}, ${Math.round(det.bbox.y1)})`;
+            
+            tbody.innerHTML += `
+                <tr>
+                    <td>${idx + 1}</td>
+                    <td><strong>${det.class}</strong></td>
+                    <td>${(det.confidence * 100).toFixed(1)}%</td>
+                    <td>${info}</td>
+                    <td>${alertEmoji} ${alertLevel}</td>
+                </tr>
+            `;
+        });
+        
+        if (result.detections.length > 50) {
+            tbody.innerHTML += `<tr><td colspan="5" style="text-align: center; color: #0ff;">Showing 50 of ${result.detections.length} total</td></tr>`;
+        }
+    }
+    
+    const summary = document.getElementById('classificationSummary');
+    if (result.summary) {
+        summary.innerHTML = Object.entries(result.summary)
+            .map(([cls, cnt]) => `<p><strong>${cls}:</strong> ${cnt}</p>`)
+            .join('');
+    } else {
+        const classes = {};
+        result.detections.forEach(d => classes[d.class] = (classes[d.class] || 0) + 1);
+        summary.innerHTML = Object.entries(classes)
+            .map(([cls, cnt]) => `<p><strong>${cls}:</strong> ${cnt}</p>`)
+            .join('');
+    }
+    
+    resultsSection.classList.remove('hidden');
+}
+
+
+        function resetUpload() {
+            fileInput.value = '';
+            fileInfo.classList.add('hidden');
+            previewBox.classList.add('hidden');
+            resultsSection.classList.add('hidden');
+            document.getElementById('instantSuccessCard').classList.add('hidden');
+            detectBtn.disabled = true;
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+        }
+
+        // Test backend on load
+        window.addEventListener('load', async () => {
+            try {
+                const res = await fetch(`${API_URL}/health`);
+                if (res.ok) {
+                    console.log('✅ Backend connected');
+                }
+            } catch (e) {
+                console.error('❌ Backend not running!');
+            }
+        });
+    </script>
+</body>
+</html>

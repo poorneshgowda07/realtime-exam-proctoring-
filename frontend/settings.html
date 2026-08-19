@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Malpractice Detection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🎓 ProctorAI</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">
+                    <span class="icon">📊</span> Dashboard
+                </a>
+                <a href="upload.html" class="nav-item">
+                    <span class="icon">📤</span> Upload
+                </a>
+                <a href="settings.html" class="nav-item active">
+                    <span class="icon">⚙️</span> Settings
+                </a>
+                <a href="live.html" class="nav-item">
+    <span class="icon">📹</span> Live Detection
+        </a>
+
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1>Settings & Configuration</h1>
+            </header>
+
+            <div class="settings-container">
+                <!-- Detection Settings -->
+                <section class="settings-section">
+                    <h2>🎯 Detection Settings</h2>
+                    
+                    <div class="setting-item">
+                        <label>Confidence Threshold</label>
+                        <p class="description">Minimum confidence score for detections (0.0 - 1.0)</p>
+                        <input type="range" id="confidenceThreshold" min="0.1" max="0.9" step="0.1" value="0.5" class="slider">
+                        <span id="confidenceDisplay">0.5</span>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Enable GPU Acceleration</label>
+                        <p class="description">Use GPU for faster detection if available</p>
+                        <input type="checkbox" id="gpuToggle" checked class="toggle">
+                        <span id="gpuStatus" class="status-text">🟢 Enabled</span>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Model Path</label>
+                        <p class="description">Path to your best.pt model file</p>
+                        <input type="text" id="modelPath" value="D:/malpractice-detection-system/models/best.pt" class="input-field" disabled>
+                    </div>
+                </section>
+
+                <!-- Alert Settings -->
+                <section class="settings-section">
+                    <h2>🚨 Alert Settings</h2>
+                    
+                    <div class="setting-item">
+                        <label>Enable Alerts</label>
+                        <input type="checkbox" id="alertsToggle" checked class="toggle">
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Alert Confidence Level</label>
+                        <p class="description">Trigger alert when confidence exceeds this level</p>
+                        <input type="range" id="alertThreshold" min="0.3" max="0.9" step="0.1" value="0.7" class="slider">
+                        <span id="alertDisplay">0.7</span>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Alert Email</label>
+                        <input type="email" id="alertEmail" placeholder="admin@exam.com" class="input-field">
+                    </div>
+                </section>
+
+                <!-- System Settings -->
+                <section class="settings-section">
+                    <h2>⚙️ System Settings</h2>
+                    
+                    <div class="setting-item">
+                        <label>Max Upload Size (MB)</label>
+                        <input type="number" id="maxUploadSize" value="500" class="input-field">
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Auto-Delete Logs After (Days)</label>
+                        <input type="number" id="autoDeleteDays" value="30" class="input-field">
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Theme</label>
+                        <select id="themeSelect" class="input-field">
+                            <option value="dark">🌙 Dark Mode</option>
+                            <option value="light">☀️ Light Mode</option>
+                            <option value="auto">🔄 Auto</option>
+                        </select>
+                    </div>
+                </section>
+
+                <!-- Action Buttons -->
+                <section class="settings-actions">
+                    <button class="btn btn-primary" onclick="saveSettings()">💾 Save Settings</button>
+                    <button class="btn btn-secondary" onclick="resetSettings()">🔄 Reset to Default</button>
+                    <button class="btn btn-danger" onclick="clearAllLogs()">🗑️ Clear All Logs</button>
+                </section>
+
+                <!-- Status Messages -->
+                <div id="statusMessage" class="status-message hidden"></div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Load settings from localStorage
+        window.addEventListener('load', loadSettings);
+
+        // Update displays
+        document.getElementById('confidenceThreshold').addEventListener('input', (e) => {
+            document.getElementById('confidenceDisplay').textContent = e.target.value;
+        });
+
+        document.getElementById('alertThreshold').addEventListener('input', (e) => {
+            document.getElementById('alertDisplay').textContent = e.target.value;
+        });
+
+        document.getElementById('gpuToggle').addEventListener('change', (e) => {
+            document.getElementById('gpuStatus').textContent = e.target.checked ? '🟢 Enabled' : '🔴 Disabled';
+        });
+
+        function loadSettings() {
+            const settings = JSON.parse(localStorage.getItem('appSettings')) || {};
+            document.getElementById('confidenceThreshold').value = settings.confidence || 0.5;
+            document.getElementById('alertThreshold').value = settings.alertThreshold || 0.7;
+            document.getElementById('alertEmail').value = settings.alertEmail || '';
+            document.getElementById('maxUploadSize').value = settings.maxUploadSize || 500;
+            document.getElementById('autoDeleteDays').value = settings.autoDeleteDays || 30;
+            document.getElementById('themeSelect').value = settings.theme || 'dark';
+            document.getElementById('gpuToggle').checked = settings.gpu !== false;
+            
+            // Update displays
+            document.getElementById('confidenceDisplay').textContent = settings.confidence || 0.5;
+            document.getElementById('alertDisplay').textContent = settings.alertThreshold || 0.7;
+        }
+
+        function saveSettings() {
+            const settings = {
+                confidence: parseFloat(document.getElementById('confidenceThreshold').value),
+                alertThreshold: parseFloat(document.getElementById('alertThreshold').value),
+                alertEmail: document.getElementById('alertEmail').value,
+                maxUploadSize: parseInt(document.getElementById('maxUploadSize').value),
+                autoDeleteDays: parseInt(document.getElementById('autoDeleteDays').value),
+                theme: document.getElementById('themeSelect').value,
+                gpu: document.getElementById('gpuToggle').checked,
+            };
+
+            localStorage.setItem('appSettings', JSON.stringify(settings));
+            showStatus('✅ Settings saved successfully!', 'success');
+        }
+
+        function resetSettings() {
+            if (confirm('Are you sure you want to reset all settings to default?')) {
+                localStorage.removeItem('appSettings');
+                location.reload();
+            }
+        }
+
+        function clearAllLogs() {
+            if (confirm('Are you sure? This will delete all detection logs permanently.')) {
+                fetch('http://localhost:5000/logs/clear', { method: 'POST' })
+                    .then(() => showStatus('✅ All logs cleared!', 'success'))
+                    .catch(() => showStatus('❌ Error clearing logs', 'error'));
+            }
+        }
+
+        function showStatus(message, type) {
+            const el = document.getElementById('statusMessage');
+            el.textContent = message;
+            el.className = `status-message ${type}`;
+            el.classList.remove('hidden');
+            setTimeout(() => el.classList.add('hidden'), 3000);
+        }
+    </script>
+</body>
+</html>

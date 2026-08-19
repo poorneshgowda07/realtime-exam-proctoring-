@@ -1,0 +1,32 @@
+# Environments & Dependencies
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuration & Secrets
+.env
+.env.local
+
+# Temp directories & outputs
+uploads/
+output/
+logs/
+backend/uploads/
+backend/output/
+backend/logs/
+runs/
+
+# System & OS metadata
+.DS_Store
+Thumbs.db
+*.log
+
+# Extra nested zip artifacts
+malpractice-detection-system-main/

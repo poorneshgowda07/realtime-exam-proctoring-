@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Detection - ProctorAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .video-container {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .video-box {
+            flex: 1;
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        video, canvas {
+            width: 100%;
+            border-radius: 6px;
+            background: #000;
+        }
+        .controls {
+            margin: 20px 0;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .stats {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo"><h2>🎓 ProctorAI</h2></div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item"><span class="icon">📊</span> Dashboard</a>
+                <a href="upload.html" class="nav-item"><span class="icon">📤</span> Upload</a>
+                <a href="live.html" class="nav-item active"><span class="icon">📹</span> Live Detection</a>
+                <a href="settings.html" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div>
+                    <h1>🎥 Live Webcam Detection</h1>
+                    <p>Real-time malpractice detection using your webcam</p>
+                </div>
+            </header>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">▶️ Start Detection</button>
+                <button id="stopBtn" class="btn btn-danger" disabled>⏹️ Stop Detection</button>
+                <label>Confidence: <span id="confValue">0.2</span></label>
+                <input type="range" id="confSlider" min="0.15" max="0.6" step="0.05" value="0.2" class="slider">
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span>FPS:</span>
+                    <strong id="fps">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Detections This Session:</span>
+                    <strong id="totalDet">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Current Frame:</span>
+                    <strong id="currentDet">None</strong>
+                </div>
+            </div>
+
+            <div class="video-container">
+                <div class="video-box">
+                    <h3>📹 Live Feed</h3>
+                    <canvas id="canvas"></canvas>
+                </div>
+            </div>
+
+            <div class="detections-table">
+                <h3>🚨 Recent Detections</h3>
+                <table>
+                    <thead>
+                        <tr><th>Time</th><th>Type</th><th>Confidence</th><th>Alert</th></tr>
+                    </thead>
+                    <tbody id="detectionsTable">
+                        <tr><td colspan="4" style="text-align: center; color: #999;">No detections yet</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:5000';
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const video = document.createElement('video');
+
+        // High-performance off-screen canvas for frame resizing
+        // Running at native 640x480 resolution preserves precise details of smartwatches, earphones, and phone features
+        const offscreenCanvas = document.createElement('canvas');
+        offscreenCanvas.width = 640;
+        offscreenCanvas.height = 480;
+        const offscreenCtx = offscreenCanvas.getContext('2d');
+
+        let isRunning = false;
+        let detectionCount = 0;
+        let recentDetections = [];
+        let processing = false;
+        let lastDetections = []; // Store detections for continuous drawing
+        let detectionInterval = null; // Clean timer cleanup to prevent interval leaks
+
+        document.getElementById('confSlider').addEventListener('input', (e) => {
+            document.getElementById('confValue').textContent = e.target.value;
+        });
+
+        document.getElementById('startBtn').addEventListener('click', startDetection);
+        document.getElementById('stopBtn').addEventListener('click', stopDetection);
+
+        async function startDetection() {
+            try {
+                // Request optimized 640x480 webcam stream directly from hardware (preserves sharp feature shapes)
+                const stream = await navigator.mediaDevices.getUserMedia({ 
+                    video: { width: { ideal: 640 }, height: { ideal: 480 } } 
+                });
+                
+                video.srcObject = stream;
+                video.play();
+
+                video.onloadedmetadata = () => {
+                    canvas.width = video.videoWidth;
+                    canvas.height = video.videoHeight;
+                    isRunning = true;
+                    document.getElementById('startBtn').disabled = true;
+                    document.getElementById('stopBtn').disabled = false;
+                    
+                    // Smooth 60 FPS drawing loop
+                    drawLoop();
+                    
+                    // Clear any existing active intervals first to avoid leaks
+                    if (detectionInterval) {
+                        clearInterval(detectionInterval);
+                    }
+                    
+                    // Trigger detection every 200ms (near real-time, non-blocking)
+                    detectionInterval = setInterval(detectFrame, 200);
+                    console.log('📹 Live proctoring session started successfully');
+                };
+            } catch (err) {
+                alert('❌ Cannot access webcam: ' + err.message);
+            }
+        }
+
+        function stopDetection() {
+            isRunning = false;
+            
+            // Clean up the detection timer
+            if (detectionInterval) {
+                clearInterval(detectionInterval);
+                detectionInterval = null;
+            }
+            
+            if (video.srcObject) {
+                video.srcObject.getTracks().forEach(track => track.stop());
+            }
+            document.getElementById('startBtn').disabled = false;
+            document.getElementById('stopBtn').disabled = true;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            lastDetections = [];
+            processing = false;
+            console.log('⏹️ Live proctoring session stopped');
+        }
+
+        // Smooth video rendering with persistent boxes
+        function drawLoop() {
+            if (!isRunning) return;
+            
+            // Draw video frame
+            ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+            
+            // Redraw last detections on top
+            if (lastDetections.length > 0) {
+                drawDetections(lastDetections);
+            }
+            
+            requestAnimationFrame(drawLoop);
+        }
+
+        // Detection using offscreen canvas compression (extremely fast on CPU)
+        async function detectFrame() {
+            if (!isRunning || processing) return;
+            processing = true;
+
+            // Draw current webcam frame onto offscreen canvas (resize to 640x480)
+            offscreenCtx.drawImage(video, 0, 0, 640, 480);
+            
+            // Convert to lightweight compressed JPEG to avoid network delays
+            offscreenCanvas.toBlob(async (blob) => {
+                if (!blob) {
+                    processing = false;
+                    return;
+                }
+
+                const formData = new FormData();
+                formData.append('file', blob, 'frame.jpg');
+                formData.append('confidence', document.getElementById('confSlider').value);
+
+                try {
+                    const res = await fetch(`${API_URL}/detect/live`, {
+                        method: 'POST',
+                        body: formData
+                    });
+
+                    if (res.ok && isRunning) {
+                        const result = await res.json();
+                        if (result.detections) {
+                            lastDetections = result.detections; // Update stored detections
+                            if (result.detections.length > 0) {
+                                updateStats(result.detections);
+                            }
+                        }
+                    }
+                } catch (err) {
+                    console.error('Detection error:', err);
+                }
+
+                processing = false;
+            }, 'image/jpeg', 0.5); // 50% image quality decreases upload size by 10x
+        }
+
+        function drawDetections(detections) {
+            detections.forEach(det => {
+                const { x1, y1, x2, y2 } = det.bbox;
+                const color = det.alert_level === 'HIGH' ? '#ff0000' : 
+                             det.alert_level === 'MEDIUM' ? '#ffa500' : '#00ff00';
+
+                // Draw bounding box
+                ctx.strokeStyle = color;
+                ctx.lineWidth = 3;
+                ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+
+                // Draw label background
+                const label = `${det.class.toUpperCase()} ${(det.confidence * 100).toFixed(0)}%`;
+                ctx.font = 'bold 16px Arial';
+                const textWidth = ctx.measureText(label).width;
+                
+                ctx.fillStyle = color;
+                ctx.fillRect(x1, y1 - 30, textWidth + 15, 30);
+                
+                // Draw label text
+                ctx.fillStyle = '#fff';
+                ctx.fillText(label, x1 + 7, y1 - 8);
+            });
+        }
+
+        function updateStats(detections) {
+            document.getElementById('fps').textContent = '~30';
+            
+            detectionCount += detections.length;
+            document.getElementById('totalDet').textContent = detectionCount;
+
+            const current = detections.map(d => d.class).join(', ');
+            document.getElementById('currentDet').textContent = current;
+
+            detections.forEach(d => {
+                recentDetections.unshift({
+                    time: new Date().toLocaleTimeString(),
+                    ...d
+                });
+            });
+
+            recentDetections = recentDetections.slice(0, 10);
+            updateTable();
+        }
+
+        function updateTable() {
+            const tbody = document.getElementById('detectionsTable');
+            if (recentDetections.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="4" style="text-align: center; color: #999;">No detections yet</td></tr>';
+                return;
+            }
+            
+            tbody.innerHTML = recentDetections.map(d => {
+                const emoji = d.alert_level === 'HIGH' ? '🔴' : d.alert_level === 'MEDIUM' ? '🟡' : '🟢';
+                return `
+                    <tr>
+                        <td>${d.time}</td>
+                        <td><strong>${d.class}</strong></td>
+                        <td>${(d.confidence * 100).toFixed(1)}%</td>
+                        <td>${emoji} ${d.alert_level}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+    </script>
+</body>
+</html>

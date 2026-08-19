@@ -1,0 +1,3602 @@
+[
+  {
+    "timestamp": "2026-05-22T14:16:10.149050",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:11.369309",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:12.680660",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:14.019715",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:15.329385",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:16.603473",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:17.857024",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:19.106960",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:20.331224",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:21.558646",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:22.839050",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:24.096458",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:25.420236",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:26.740455",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:27.973893",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:29.236769",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:30.481213",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:31.760120",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:32.956807",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:34.185510",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:35.412238",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:36.684718",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:37.906008",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:39.127503",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:40.365906",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:41.606411",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:42.849731",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:44.051699",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:45.296376",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:46.536457",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:47.772079",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:49.035707",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:50.264264",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:51.501942",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:52.712648",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:53.927419",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:55.182400",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:56.444966",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:57.648212",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:16:58.883488",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:00.119763",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:01.342869",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:02.594464",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:03.850359",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:05.140646",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:06.397096",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:07.638038",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:08.900251",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:10.149698",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:11.372532",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:12.603425",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:13.823413",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:15.076948",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:16.333306",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:17.539938",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:18.772673",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:19.990186",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:21.214808",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:22.459443",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:23.686997",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:24.930784",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:26.152865",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:27.359028",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:28.584135",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:29.814314",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:31.056901",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:32.271729",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:33.534542",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:34.789743",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:36.021244",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:37.285342",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:38.546169",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:39.786607",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:40.999843",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:42.236232",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:43.520966",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:44.752980",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:45.997444",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:47.213604",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:48.443654",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:49.611444",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:50.938161",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:52.162469",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:53.410174",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:54.608689",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:55.829352",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:57.115352",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:58.342818",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:17:59.544801",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:00.746924",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:01.973888",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:03.212344",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:04.446051",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:05.638820",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:06.886603",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:08.120325",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:09.376656",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:10.656114",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:11.889284",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.5438,
+        "alert_level": "LOW",
+        "frames_since_seen": 0
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.5021,
+        "alert_level": "HIGH",
+        "frames_since_seen": 0
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  },
+  {
+    "timestamp": "2026-05-22T14:18:13.329889",
+    "filename": "LIVE_FEED",
+    "type": "live",
+    "detection_count": 2,
+    "detections": [
+      {
+        "class": "NORMAL",
+        "raw_class": "normal",
+        "bbox": {
+          "x1": 94,
+          "y1": 431,
+          "x2": 173,
+          "y2": 479
+        },
+        "confidence": 0.435,
+        "alert_level": "LOW",
+        "frames_since_seen": 1
+      },
+      {
+        "class": "PHONE",
+        "raw_class": "Phone",
+        "bbox": {
+          "x1": 339,
+          "y1": 221,
+          "x2": 413,
+          "y2": 466
+        },
+        "confidence": 0.4017,
+        "alert_level": "HIGH",
+        "frames_since_seen": 1
+      }
+    ],
+    "total_detections": 2,
+    "confidence_threshold": 0.2
+  }
+]
