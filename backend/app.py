@@ -785,12 +785,24 @@ def update_settings():
         return jsonify({"status": "error", "message": str(e)}), 500
 
 # ---------------------------------------------------------------------
-# ERROR HANDLERS
+# FRONTEND STATIC ROUTES (FOR CLOUD DEPLOYMENT)
 # ---------------------------------------------------------------------
-@app.errorhandler(404)
-def not_found(error):
+@app.route('/')
+def index_page():
+    frontend_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'frontend'))
+    return send_file(os.path.join(frontend_dir, 'index.html'))
+
+@app.route('/<path:filename>')
+def serve_frontend_static(filename):
+    frontend_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'frontend'))
+    target = os.path.join(frontend_dir, filename)
+    if os.path.exists(target) and os.path.isfile(target):
+        return send_file(target)
     return jsonify({"status": "error", "message": "Endpoint not found"}), 404
 
+# ---------------------------------------------------------------------
+# ERROR HANDLERS
+# ---------------------------------------------------------------------
 @app.errorhandler(500)
 def internal_error(error):
     logger.error(f"Internal server error: {error}")
@@ -816,11 +828,11 @@ if __name__ == '__main__':
     logger.info(f"Max upload MB:  {os.getenv('MAX_UPLOAD_SIZE', 500)}")
     logger.info(f"Default conf:   {os.getenv('CONFIDENCE_THRESHOLD', 0.5)}")
 
-    port = int(os.getenv('FLASK_PORT', 5000))
-    debug = os.getenv('FLASK_DEBUG', 'True').lower() == 'true'
+    port = int(os.getenv('PORT', os.getenv('FLASK_PORT', 5000)))
+    debug = os.getenv('FLASK_DEBUG', 'False').lower() == 'true'
 
     logger.info("=" * 80)
-    logger.info(f"Server running on http://localhost:{port}")
+    logger.info(f"Server running on port {port}")
     logger.info(f"Health endpoint: http://localhost:{port}/health")
     logger.info("=" * 80)
 

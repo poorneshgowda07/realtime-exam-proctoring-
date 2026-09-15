@@ -260,7 +260,7 @@
     </div>
 
     <script>
-        const API_URL = 'http://localhost:5000';
+        const API_URL = (window.location.origin.includes(':8000') || (window.location.hostname === 'localhost' && window.location.port === '8000')) ? 'http://localhost:5000' : window.location.origin;
 
         // Elements
         const uploadBox = document.getElementById('uploadBox');

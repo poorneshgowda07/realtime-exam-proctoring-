@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: realtime-exam-proctoring
+    env: python
+    buildCommand: apt-get update && apt-get install -y libgl1-mesa-glx libglib2.0-0 && pip install -r backend/requirements.txt
+    startCommand: python backend/app.py

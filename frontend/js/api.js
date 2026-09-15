@@ -3,7 +3,7 @@
  * Handles all communication with backend
  */
 
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = (window.location.origin.includes(':8000') || (window.location.hostname === 'localhost' && window.location.port === '8000')) ? 'http://localhost:5000' : window.location.origin;
 const API_TIMEOUT = 30000; // 30 seconds
 
 class APIClient {
